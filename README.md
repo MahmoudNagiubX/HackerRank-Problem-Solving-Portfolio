@@ -26,7 +26,7 @@ Each solution is implemented with a focus on:
 
 | # | Problem Name | Difficulty | Category | Solution |
 |:--:|:---|:---:|:---:|:---:|
-| 1 | Say "Hello, World!" With Python | Easy | Introduction | [View](./Q1.py) |
+| 1 | Say "Hello, World!" With Python | Easy | Introduction | [View](HackerRank/Q1.py) |
 | 2 | Arithmetic Operators | Easy | Introduction | [View](./Q2.py) |
 | 3 | Python: Division | Easy | Introduction | [View](./Q3.py) |
 | 4 | Loops | Easy | Introduction | [View](./Q4.py) |
