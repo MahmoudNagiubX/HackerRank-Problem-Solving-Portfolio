@@ -27,34 +27,34 @@ Each solution is implemented with a focus on:
 | # | Problem Name | Difficulty | Category | Solution |
 |:--:|:---|:---:|:---:|:---:|
 | 1 | Say "Hello, World!" With Python | Easy | Introduction | [View](HackerRank/Q1.py) |
-| 2 | Arithmetic Operators | Easy | Introduction | [View](./Q2.py) |
-| 3 | Python: Division | Easy | Introduction | [View](./Q3.py) |
-| 4 | Loops | Easy | Introduction | [View](./Q4.py) |
-| 5 | Write a Function (Leap Year) | Easy | Introduction | [View](./Q5.py) |
-| 6 | Print Function | Easy | Introduction | [View](./Q6.py) |
-| 7 | Python If-Else | Easy | Introduction | [View](./Q7.py) |
-| 8 | List Comprehensions | Easy | Basic Data Types | [View](./Q8.py) |
-| 9 | Find the Runner-Up Score! | Easy | Basic Data Types | [View](./Q9.py) |
-| 10 | Nested Lists | Easy | Basic Data Types | [View](./Q10.py) |
-| 11 | Finding the percentage | Easy | Basic Data Types | [View](./Q11.py) |
-| 12 | Lists | Easy | Basic Data Types | [View](./Q12.py) |
-| 13 | sWAP cASE | Easy | Strings | [View](./Q13.py) |
-| 14 | String Split and Join | Easy | Strings | [View](./Q14.py) |
-| 15 | What's Your Name? | Easy | Strings | [View](./Q15.py) |
-| 16 | Mutations | Easy | Strings | [View](./Q16.py) |
-| 17 | Find a string | Easy | Strings | [View](./Q17.py) |
-| 18 | String Validators | Easy | Strings | [View](./Q18.py) |
-| 19 | Text Alignment | Easy | Strings | [View](./Q19.py) |
-| 20 | Text Wrap | Easy | Strings | [View](./Q20.py) |
-| 21 | Designer Door Mat | Easy | Strings | [View](./Q21.py) |
-| 22 | String Formatting | Easy | Strings | [View](./Q22.py) |
-| 23 | Alphabet Rangoli | Easy | Strings | [View](./Q23.py) |
-| 24 | Capitalize! | Easy | Strings | [View](./Q24.py) |
-| 25 | The Minion Game | Medium | Strings | [View](./Q25.py) |
-| 26 | Merge the Tools! | Medium | Strings | [View](./Q26.py) |
-| 27 | Reduce Function | Medium | Python Functionals | [View](./Q27.py) |
-| 28 | Regex Substitution | Medium | Regex and Parsing | [View](./Q28.py) |
-| 29 | Set .intersection() Operation | Easy | Sets | [View](./Q29.py) |
+| 2 | Arithmetic Operators | Easy | Introduction | [View](HackerRank/Q2.py) |
+| 3 | Python: Division | Easy | Introduction | [View](HackerRank/Q3.py) |
+| 4 | Loops | Easy | Introduction | [View](HackerRank/Q4.py) |
+| 5 | Write a Function (Leap Year) | Easy | Introduction | [View](HackerRank/Q5.py) |
+| 6 | Print Function | Easy | Introduction | [View](HackerRank/Q6.py) |
+| 7 | Python If-Else | Easy | Introduction | [View](HackerRank/Q7.py) |
+| 8 | List Comprehensions | Easy | Basic Data Types | [View](HackerRank/Q8.py) |
+| 9 | Find the Runner-Up Score! | Easy | Basic Data Types | [View](HackerRank/Q9.py) |
+| 10 | Nested Lists | Easy | Basic Data Types | [View](HackerRank/Q10.py) |
+| 11 | Finding the percentage | Easy | Basic Data Types | [View](HackerRank/Q11.py) |
+| 12 | Lists | Easy | Basic Data Types | [View](HackerRank/Q12.py) |
+| 13 | sWAP cASE | Easy | Strings | [View](HackerRank/Q13.py) |
+| 14 | String Split and Join | Easy | Strings | [View](HackerRank/Q14.py) |
+| 15 | What's Your Name? | Easy | Strings | [View](HackerRank/Q15.py) |
+| 16 | Mutations | Easy | Strings | [View](HackerRank/Q16.py) |
+| 17 | Find a string | Easy | Strings | [View](HackerRank/Q17.py) |
+| 18 | String Validators | Easy | Strings | [View](HackerRank/Q18.py) |
+| 19 | Text Alignment | Easy | Strings | [View](HackerRank/Q19.py) |
+| 20 | Text Wrap | Easy | Strings | [View](HackerRank/Q20.py) |
+| 21 | Designer Door Mat | Easy | Strings | [View](HackerRank/Q21.py) |
+| 22 | String Formatting | Easy | Strings | [View](HackerRank/Q22.py) |
+| 23 | Alphabet Rangoli | Easy | Strings | [View](HackerRank/Q23.py) |
+| 24 | Capitalize! | Easy | Strings | [View](HackerRank/Q24.py) |
+| 25 | The Minion Game | Medium | Strings | [View](HackerRank/Q25.py) |
+| 26 | Merge the Tools! | Medium | Strings | [View](HackerRank/Q26.py) |
+| 27 | Reduce Function | Medium | Python Functionals | [View](HackerRank/Q27.py) |
+| 28 | Regex Substitution | Medium | Regex and Parsing | [View](HackerRank/Q28.py) |
+| 29 | Set .intersection() Operation | Easy | Sets | [View](HackerRank/Q29.py) |
 
 > **Note:** Click on the "View" links to see the implementation details.
 
