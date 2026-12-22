@@ -1,31 +1,29 @@
-# 🚀 HackerRank Solutions | 5-Star Problem Solving
+<a id="top"></a>
 
-![HackerRank](https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)
-![Stars](https://img.shields.io/badge/Rank-⭐⭐⭐⭐⭐-gold?style=for-the-badge)
-![Solved](https://img.shields.io/badge/Problems%20Solved-29-blue?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p align="center">
+  <img src="docs/images/banner.webp" alt="HackerRank Solutions: 29 Python challenges, solved and indexed" width="100%" />
+</p>
 
-## 📌 Overview
-Welcome to my coding portfolio! This repository hosts my solutions to **29 algorithmic challenges** on HackerRank. Achieving the **5-Star Gold Badge** in the Python domain reflects my dedication to mastering data structures, algorithm optimization, and clean code practices.
+<p align="center">
+  <img src="https://img.shields.io/badge/solved-29-1B7F46?style=flat-square" alt="solved: 29" />
+  <img src="https://img.shields.io/badge/language-Python-1B7F46?style=flat-square&logo=python&logoColor=white" alt="language: Python" />
+  <img src="https://img.shields.io/badge/levels-25%20easy%2C%204%20medium-1B7F46?style=flat-square" alt="levels: 25 easy, 4 medium" />
+</p>
 
-Each solution is implemented with a focus on:
-- **Efficiency:** Optimizing time ($O(n)$) and space complexity.
-- **Readability:** Clean, documented code structure.
-- **Logic:** Solving complex mathematical and logical problems.
+<p align="center">
+  <a href="#overview"><b>Overview</b></a> &nbsp;•&nbsp; <a href="#solutions"><b>Solutions</b></a> &nbsp;•&nbsp; <a href="#getting-started"><b>Getting started</b></a>
+</p>
 
----
+## Overview
 
-## 🏆 Key Achievements
-- **Rank:** Top-tier 5-Star Gold Badge in Python.
-- **Milestone:** 29 Problems Solved (and counting).
-- **Focus:** Strings, Data Types, and Regular Expressions.
+My Python solutions to 29 HackerRank challenges, one file for each. They cover strings, basic data types, sets, functional tools and regular expressions.
 
----
+See my [HackerRank profile](https://www.hackerrank.com/profile/mahmoud_nagib09).
 
-## 📊 Solution Index
+## Solutions
 
 | # | Problem Name | Difficulty | Category | Solution |
-|:--:|:---|:---:|:---:|:---:|
+| :--: | :--- | :---: | :---: | :---: |
 | 1 | Say "Hello, World!" With Python | Easy | Introduction | [View](HackerRank/Q1.py) |
 | 2 | Arithmetic Operators | Easy | Introduction | [View](HackerRank/Q2.py) |
 | 3 | Python: Division | Easy | Introduction | [View](HackerRank/Q3.py) |
@@ -56,18 +54,20 @@ Each solution is implemented with a focus on:
 | 28 | Regex Substitution | Medium | Regex and Parsing | [View](HackerRank/Q28.py) |
 | 29 | Set .intersection() Operation | Easy | Sets | [View](HackerRank/Q29.py) |
 
-> **Note:** Click on the "View" links to see the implementation details.
+## Getting started
+
+Each file reads its input the way HackerRank sends it. Pick a challenge, run the file and type the input.
+
+```bash
+git clone https://github.com/MahmoudNagiubX/HackerRank-Problem-Solving-Portfolio.git
+cd HackerRank-Problem-Solving-Portfolio
+python HackerRank/Q2.py
+```
 
 ---
 
-## 🛠️ Tech Stack
-- **Language:** Python 3.x
-- **Libraries Used:** `re` (Regex), `textwrap`, `fractions`, `functools`.
-- **Concepts Covered:** String Manipulation, List Comprehensions, Regex Patterns, and Set Operations.
-
----
-
-## 🔗 Connect with Me
-- **HackerRank Profile:** [View My Profile](https://www.hackerrank.com/profile/mahmoud_nagib09)
-- **LinkedIn:** [@MahmoudNagiub](https://www.linkedin.com/in/mahmoudnagiubb/)
-- **GitHub:** [@MahmoudNagiubX](https://github.com/MahmoudNagiubX)
+<p align="center">
+  Built by <a href="https://github.com/MahmoudNagiubX"><b>Mahmoud Nagiub</b></a>, Software Engineering student at the Egyptian Chinese University
+  <br />
+  <a href="https://github.com/MahmoudNagiubX">GitHub</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/in/mahmoudnagiubb/">LinkedIn</a> &nbsp;•&nbsp; <a href="#top">Back to top</a>
+</p>
